@@ -1,0 +1,168 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Home">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:foreground="@drawable/foreground_design"
+        android:scaleType="centerCrop"
+        android:src="@drawable/reg3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <!-- Home Page TextView in the top right corner -->
+    <TextView
+        android:id="@+id/homePageText"
+        android:layout_width="107dp"
+        android:layout_height="39dp"
+        android:layout_margin="16dp"
+        android:layout_marginTop="8dp"
+        android:text="Home Page"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Notification Icon -->
+
+    <!-- Room Reservation Layout -->
+
+    <ImageView
+        android:id="@+id/notificationIcon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="140dp"
+        android:contentDescription="Notifications"
+        android:src="@drawable/ic_notification"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/roomReservationLayout"
+        android:layout_width="326dp"
+        android:layout_height="210dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/border"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.67"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.155">
+
+        <ImageView
+            android:id="@+id/roomReservationImage"
+            android:layout_width="187dp"
+            android:layout_height="116dp"
+            android:contentDescription="Room Reservation Image"
+            android:src="@drawable/room" />
+
+        <Button
+            android:id="@+id/roomReservationButton"
+            android:layout_width="wrap_content"
+            android:layout_height="61dp"
+            android:text="Room Reservation" />
+    </LinearLayout>
+
+    <!-- Hotel Info Layout -->
+    <LinearLayout
+        android:id="@+id/hotelInfoLayout"
+        android:layout_width="329dp"
+        android:layout_height="189dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/border"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.753"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
+
+        <ImageView
+            android:id="@+id/hotelInfoImage"
+            android:layout_width="188dp"
+            android:layout_height="99dp"
+            android:contentDescription="Hotel information Image"
+            android:src="@drawable/hotel1" />
+
+        <Button
+            android:id="@+id/hotelInfoButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Hotel Information" />
+    </LinearLayout>
+
+    <!-- Service Reservation Layout -->
+    <LinearLayout
+        android:id="@+id/serviceReservationLayout"
+        android:layout_width="326dp"
+        android:layout_height="200dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/border"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.702"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.597">
+
+        <ImageView
+            android:id="@+id/serviceReservationImage"
+            android:layout_width="183dp"
+            android:layout_height="100dp"
+            android:contentDescription="Service Reservation Image"
+            android:src="@drawable/service" />
+
+        <Button
+            android:id="@+id/btnServiceReserve"
+            android:layout_width="184dp"
+            android:layout_height="wrap_content"
+            android:text="Service Reservation" />
+    </LinearLayout>
+
+    <!-- Profile Button -->
+    <Button
+        android:id="@+id/profileButton"
+        android:layout_width="101dp"
+        android:layout_height="47dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/btn_rounded"
+        android:drawableStart="@drawable/ic_profile"
+        android:elevation="6dp"
+        android:padding="10dp"
+        android:text="View Profile"
+        android:textColor="#FFFFFF"
+        android:textSize="8sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.783"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

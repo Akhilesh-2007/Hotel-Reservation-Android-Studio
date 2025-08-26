@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/border"
+        android:padding="12dp"
+        android:gravity="center"
+        android:clipToPadding="false">
+
+        <!-- Guest Details -->
+        <EditText
+            android:id="@+id/etGuestName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Guest Name"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:background="@drawable/edittext_background"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etGuestID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:background="@drawable/edittext_background"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etCheckInDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Check-in Date" />
+
+        <EditText
+            android:id="@+id/etCheckOutDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Check-out Date" />
+
+        <!-- First Room -->
+        <TextView
+            android:id="@+id/tvRoomType1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room Type: Ocean View Suite"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/ivRoomImage1"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/sea"
+            android:contentDescription="Room Image 1"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/tvRoomDescription1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description: A luxurious ocean-view suite with all modern amenities."
+            android:textColor="@color/black"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoomPrice1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price per night: $250"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnBookRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Room"
+            android:textColor="@color/black"
+            android:background="@drawable/btn_bg_design"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Second Room -->
+        <TextView
+            android:id="@+id/tvRoomType2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room Type: Deluxe Room"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/ivRoomImage2"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/deul"
+            android:contentDescription="Room Image 2"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/tvRoomDescription2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description: A comfortable room with all deluxe amenities."
+            android:textColor="@color/black"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoomPrice2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price per night: $180"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnBookRoom2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Room"
+            android:textColor="@color/black"
+            android:background="@drawable/btn_bg_design"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Third Room -->
+        <TextView
+            android:id="@+id/tvRoomType3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room Type: Garden View Room"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/ivRoomImage3"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/garden"
+            android:contentDescription="Room Image 3"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/tvRoomDescription3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description: A cozy room with a view of the beautiful garden."
+            android:textColor="@color/black"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRoomPrice3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price per night: $150"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnBookRoom3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Room"
+            android:textColor="@color/black"
+            android:background="@drawable/btn_bg_design"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

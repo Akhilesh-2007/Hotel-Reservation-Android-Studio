@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminActivity"
+    android:padding="20dp"
+    android:background="@drawable/reg4"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/admin_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Panel"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btn_approve_room"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Approve Room Booking"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/admin_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btn_approve_service"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Approve Service Booking"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/btn_approve_room"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btn_manage_room"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Manage Room Bookings"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/btn_approve_service"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btn_manage_service"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Manage Services"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/btn_manage_room"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btn_manage_hotel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Manage Hotel Information"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/btn_manage_service"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+
+    <Button
+        android:id="@+id/btn_manage_notifications"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Manage Notifications"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@+id/btn_manage_hotel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+
+    <Button
+        android:id="@+id/btn_logout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:backgroundTint="@android:color/holo_red_dark"
+        android:text="Logout"
+        android:textColor="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_manage_hotel" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
